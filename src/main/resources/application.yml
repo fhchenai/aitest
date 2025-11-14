@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: ai-agent
+  ai:
+    dashscope:
+      api-key: sk-12a97eaa8c7845e9bd49830c3e7996f7
+      chat:
+        options:
+          model: qwen-plus
+          temperature: 0.7
+
+server:
+  port: 8123
+
+knife4j:
+  enable: true
+  setting:
+    language: zh-CN
+    enable-swagger-models: true
+    enable-document-manage: true
+
+logging:
+  level:
+    com.ai: DEBUG
+    org.springframework.ai: INFO
